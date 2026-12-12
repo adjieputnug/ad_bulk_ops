@@ -1,0 +1,2 @@
+name;scope;category;path;server
+App-Access-Group;Global;Security;OU=Groups,DC=corp,DC=example,DC=com;corp.example.com

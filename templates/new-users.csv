@@ -1,0 +1,2 @@
+FirstName;LastName;Initials;Username;sn;Email;Telephone;Office;JobTitle;Department;Company;Password;LogonDomain;Description;Server;OU
+John;Doe;JD;jdoe;10001;john.doe@example.com;+6200000000;HQ;System Engineer;IT;Example Corp;ChangeMe!123;corp.example.com;Standard user account;corp.example.com;OU=Users,DC=corp,DC=example,DC=com

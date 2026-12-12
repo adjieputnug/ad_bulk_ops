@@ -1,0 +1,2 @@
+SamAccountName;DomainServer;OU
+jdoe;corp.example.com;OU=Users,OU=HeadOffice,DC=corp,DC=example,DC=com

@@ -1,0 +1,7 @@
+output/
+logs/
+*.log
+cred.txt
+*.xlsx
+*.docx
+*.msg
